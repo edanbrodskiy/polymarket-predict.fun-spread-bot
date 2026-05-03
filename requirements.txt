@@ -1,0 +1,11 @@
+aiohttp>=3.9.0
+aiogram>=3.4.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+rapidfuzz>=3.6.0
+python-dotenv>=1.0.0
+loguru>=0.7.0
+py-clob-client>=0.16.0
+predict-sdk>=0.0.16
+web3>=6.0.0,<8.0.0
+eth-account>=0.11.0
